@@ -1,0 +1,22 @@
+ [          
+            {
+                "id":1,
+                "nombre": "Raul",
+                "clave": "123456"
+
+            },
+            {
+                "id":2,
+                "nombre": "Rolando",
+                "clave": "1111111"
+
+
+            },
+            {
+                "id":3,
+                "nombre": "'Juan'",
+                "clave": "DIOS10"
+
+
+            }
+        ]
